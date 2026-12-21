@@ -147,6 +147,30 @@ footer { text-align: center; color: #dfe8ff; font-size: .85rem; font-weight: 600
     </div>
   </article>
 
+  <!-- AUTO:CLIPS START (tracker.py writes this part; edits here are replaced) -->
+  <style>
+.clips { padding: 18px 16px 16px; display: grid; gap: 12px; }
+.clips h3 { font-family: var(--display); font-weight: 700; font-size: 1.1rem; margin: 0; }
+.clips h3 small { display: block; color: var(--soft); font-weight: 500; font-size: .8rem; letter-spacing: .04em; }
+.clips ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.clips li a { display: grid; gap: 5px; color: var(--ink); text-decoration: none; }
+.clips .th { position: relative; display: block; border: 2.5px solid var(--ink); border-radius: 14px; overflow: hidden; background: var(--night); box-shadow: 0 3px 0 var(--ink); transition: transform .12s ease, box-shadow .12s ease; }
+.clips .th img { display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; }
+.clips a:hover .th { transform: translateY(-2px); box-shadow: 0 5px 0 var(--ink); }
+.clips a:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; border-radius: 14px; }
+.clips .nw { position: absolute; top: 6px; left: 6px; background: var(--crown); border: 2px solid var(--ink); border-radius: 7px; padding: 0 6px; font-family: var(--display); font-weight: 700; font-size: .72rem; }
+.clips .ct { font-weight: 600; font-size: .8rem; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.clips time { color: var(--soft); font-size: .76rem; }
+.clips .more { display: flex; flex-wrap: wrap; gap: 10px; }
+</style>
+  <section class="card clips pop" aria-label="คลิปล่าสุด">
+    <h3>คลิปล่าสุดบน YouTube<small>อัปเดตอัตโนมัติเมื่อมีคลิปใหม่</small></h3>
+    <ul><li><a href="https://www.youtube.com/shorts/_IPohzazdAg" target="_blank" rel="noopener"><span class="th"><img src="https://i.ytimg.com/vi/_IPohzazdAg/hqdefault.jpg" alt="" loading="lazy"><span class=nw>ใหม่</span></span><span class="ct">I Thought the Dragon Was the Final Boss… 💀</span><time datetime="2026-12-21T11:01:28+00:00">21 ธ.ค. 69</time></a></li><li><a href="https://www.youtube.com/shorts/AFuCXuR62mM" target="_blank" rel="noopener"><span class="th"><img src="https://i.ytimg.com/vi/AFuCXuR62mM/hqdefault.jpg" alt="" loading="lazy"></span><span class="ct">THE VILLAINOUS GUILD ตอนที่ 3</span><time datetime="2026-12-12T15:46:30+00:00">12 ธ.ค. 69</time></a></li><li><a href="https://www.youtube.com/shorts/gcFyX922Y_A" target="_blank" rel="noopener"><span class="th"><img src="https://i.ytimg.com/vi/gcFyX922Y_A/hqdefault.jpg" alt="" loading="lazy"></span><span class="ct">THE VILLAINOUS GUILD ตอนที่ 2</span><time datetime="2026-12-08T03:59:24+00:00">8 ธ.ค. 69</time></a></li><li><a href="https://www.youtube.com/shorts/zVF7L5yEOIU" target="_blank" rel="noopener"><span class="th"><img src="https://i.ytimg.com/vi/zVF7L5yEOIU/hqdefault.jpg" alt="" loading="lazy"></span><span class="ct">THE VILLIANOUS GUILD ตอนที่ 1</span><time datetime="2026-12-01T01:27:13+00:00">1 ธ.ค. 69</time></a></li><li><a href="https://www.youtube.com/shorts/xHNzezuHC5Y" target="_blank" rel="noopener"><span class="th"><img src="https://i.ytimg.com/vi/xHNzezuHC5Y/hqdefault.jpg" alt="" loading="lazy"></span><span class="ct">ภาพวาดหายไปไหน!?</span><time datetime="2026-11-25T03:22:52+00:00">25 พ.ย. 69</time></a></li><li><a href="https://www.youtube.com/shorts/5WH0ij7mxnU" target="_blank" rel="noopener"><span class="th"><img src="https://i.ytimg.com/vi/5WH0ij7mxnU/hqdefault.jpg" alt="" loading="lazy"></span><span class="ct">THE PUPPET MASTER ตอนจบ</span><time datetime="2026-11-25T00:51:57+00:00">25 พ.ย. 69</time></a></li></ul>
+    <div class="more"><a class="btn primary" href="https://www.youtube.com/@ChasterClipZ/shorts" target="_blank" rel="noopener">ดูทั้งหมดบน YouTube</a><a class="btn" href="performance.html">ดูสถิติช่อง</a></div>
+  </section>
+  <script>(function(){var n=Date.now();document.querySelectorAll(".clips time").forEach(function(t){var h=(n-new Date(t.getAttribute("datetime")))/36e5;if(h<0)return;t.textContent=h<1?Math.max(1,Math.round(h*60))+" นาทีที่แล้ว":h<24?Math.round(h)+" ชม.ที่แล้ว":h<24*14?Math.round(h/24)+" วันที่แล้ว":t.textContent;var b=t.parentNode.querySelector(".nw");if(b&&h>72)b.remove();});})();</script>
+  <!-- AUTO:CLIPS END -->
+
   <nav class="links" aria-label="ช่องทางติดตาม">
     <a class="card lk main pop" href="https://www.youtube.com/@ChasterClipZ/shorts" target="_blank" rel="noopener">
       <span class="ic yt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg></span>
